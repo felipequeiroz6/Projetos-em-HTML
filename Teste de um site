@@ -78,6 +78,10 @@
 <input type="radio"id="nond"name="sexo"value="ND">
 <label for="nond">Não Quero Informar</label>
 <br></br>
+
+<label for="data">Data de nascimento</label>
+<input type="date" id="data"name="date">
+<br></br>
 <!--Select-->
 <label for="Estado">Estado</label>
 <Select id="Estado"name="Estado">
@@ -105,6 +109,14 @@
    <button type="submit">Enviar</button>
    <button type="reset">Apagar</button>
 </form>
+
+<fieldset>
+    <h2>Nossa Localização</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3835.259654243354!2d-48.05078062327881!3d-15.999993271666321!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a2a9b5b3167a9%3A0xadca780ed76e5c07!2sUNICEPLAC%20-%20Centro%20Universit%C3%A1rio%20do%20Planalto%20Central%20Apparecido%20dos%20Santos!5e0!3m2!1spt-BR!2sbr!4v1755092916860!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+<iframe width="560"  height="315" src="https://www.youtube.com/embed/Ejkb_YpuHWs?si=Cy9kLGocRNWk_EKE" title="YouTube video player"  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+</fieldset>
 
 </body>
 </html>
