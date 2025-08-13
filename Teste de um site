@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site</title>
+</head>
+<body>
+
+    
+    <h1>Meu Site </h1>
+    <hr>
+    <h2>Lista não ordenada</h2>
+    <ul>
+        <li> Item um </li>
+        <li>Item dois</li>
+    </ul>
+    <hr>
+
+    <ol>
+    
+        <li>Primeiro item</li>
+        <li>Segundo Item</li>
+
+<ol>
+        <hr>
+<h2>Tabelas</h2>
+
+<Table width="50%" border="5">
+    <tr>
+        <th>Nome</th>
+        <th>Idade</th>
+        <th>Telefone</th>
+    </tr>
+    <tr>
+<td>Felipe</td>
+<td>23</td>
+<td>611872918209 </td>
+    </tr>
+    <tr>
+<td>Júlia</td>
+<td>21</td>
+<td>6129819822 </td>
+    </tr>
+    <tr>
+<td>Ian</td>
+<td>20</td>
+<td>6138921831203 </td>
+    </tr>
+</Table>
+</Hr>
+<h2>Formulário</h2>
+<form> 
+<fieldset>
+
+<legend>Dados de entrada</legend> <!--legenda do fieldset-->
+<!--Entrada de texto curto-->
+
+<label for="Usuário">Usuário</label>
+<input type="text"id="Usuário"placeholder="Digite seu usuário"required>
+<br></br>
+<!--Entrada de e-mail-->
+
+<label for="email">E-mail:</label>
+<input type="text"id="email"placeholder="Digite seu email"required>
+<br></br>
+<!--Entrada de senha com sensura do texto-->
+
+<label for="senha">Senha:</label>
+<input type="password"id="senha"name="senha"placeholder="Digite sua senha"required>
+<br></br>
+<!--Seleção-radio-->
+<label >Sexo</label>
+<input type="radio"id="masc"name="sexo"value="M">
+<label for="masc">Masculino</label>
+<input type="radio"id="fem"name="sexo"value="F">
+<label for="fem">Feminino</label>
+<input type="radio"id="nond"name="sexo"value="ND">
+<label for="nond">Não Quero Informar</label>
+<br></br>
+<!--Select-->
+<label for="Estado">Estado</label>
+<Select id="Estado"name="Estado">
+    <option value="">Selecione</option>
+    <option value="DF">Distrito Federal</option>
+    <option value="GO">Goiás</option>
+    <option value="SP">São Paulo</option> 
+
+</Select>
+
+<!--Seleção Múltipla-->
+<label>onde conheceu nosso site</label>
+<br></br>
+<input type="checkbox" name="Google">Google<br>
+<input type="checkbox" name="Colega">Colega<br>
+<input type="checkbox" name="TV">TV<br>
+<input type="checkbox" name="Jornal">Jornal<br>
+</fieldset>
+    <br>
+   <label for="bio">Fale mais sobre você</label> <br>
+   <textarea id="bio" cols="120" rows="5"></textarea>
+
+   <!--Botões-->
+
+   <button type="submit">Enviar</button>
+   <button type="reset">Apagar</button>
+</form>
+
+</body>
+</html>
